@@ -1,0 +1,9 @@
+[amap]
+# 高德地图 API 配置
+# 申请地址: https://console.amap.com/dev/key/app
+# 请将您的 API key 填入下方，并重命名此文件为 config.ini
+api_key = YOUR_API_KEY_HERE
+
+
+
+

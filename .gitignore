@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# PyInstaller 构建文件
+build/
+*.spec
+dist/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# 配置文件（包含敏感信息）
+config.ini
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+
+
+
